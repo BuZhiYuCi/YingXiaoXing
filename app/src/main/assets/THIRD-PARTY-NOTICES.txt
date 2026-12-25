@@ -1,0 +1,61 @@
+AndroidX Media3 / ExoPlayer 1.5.1
+Copyright The Android Open Source Project and contributors.
+Licensed under the Apache License, Version 2.0 (Apache-2.0.txt).
+https://github.com/androidx/media
+
+Mozilla CA Root Certificate Bundle (certifi/python-certifi)
+Licensed under MPL-2.0; see certifi-LICENSE.txt and ca-bundle-source.txt.
+The unmodified CA bundle is included as cacert.pem.
+
+静观 TV Android (LibreTV-App) is distributed under AGPL-3.0-or-later (LICENSE.txt).
+Upstream project: https://github.com/LibreSpark/LibreTV
+Android source: https://github.com/wangshaojie/LibreTV-App/tree/android-v2.0.24
+YingXiaoXing (影小星, formerly VideoPlanet) 2.0.0-rc6, modified 2026-12-25. Distributed under AGPL-3.0-or-later.
+
+This fork modifies the Android user interface, playback, storage and network handling.
+Retain original copyright and license notices. Corresponding source must accompany distribution
+or be provided in a manner permitted by the GNU AGPL v3 or later.
+
+ZXing Core 3.5.3, Copyright ZXing authors. Apache-2.0.
+https://github.com/zxing/zxing/tree/zxing-3.5.3
+See ZXing-LICENSE.txt for the upstream license and additional notices.
+AndroidX: Copyright The Android Open Source Project. https://developer.android.com/jetpack/androidx
+Guava and failureaccess: Copyright Google LLC and contributors. https://github.com/google/guava
+Kotlin and annotations: Copyright JetBrains s.r.o. and contributors. https://github.com/JetBrains/kotlin
+Runtime artifacts resolved by Gradle (Apache License 2.0, see Apache-2.0.txt):
+androidx.annotation:annotation-experimental:1.3.1
+androidx.annotation:annotation-jvm:1.6.0
+androidx.arch.core:core-common:2.1.0
+androidx.arch.core:core-runtime:2.1.0
+androidx.collection:collection:1.2.0
+androidx.concurrent:concurrent-futures:1.0.0
+androidx.core:core-ktx:1.9.0
+androidx.core:core:1.9.0
+androidx.core:core:1.9.0
+androidx.customview:customview-poolingcontainer:1.0.0
+androidx.customview:customview:1.0.0
+androidx.exifinterface:exifinterface:1.3.6
+androidx.lifecycle:lifecycle-common:2.3.1
+androidx.lifecycle:lifecycle-runtime:2.3.1
+androidx.media3:media3-common:1.5.1
+androidx.media3:media3-container:1.5.1
+androidx.media3:media3-database:1.5.1
+androidx.media3:media3-datasource:1.5.1
+androidx.media3:media3-decoder:1.5.1
+androidx.media3:media3-exoplayer-dash:1.5.1
+androidx.media3:media3-exoplayer-hls:1.5.1
+androidx.media3:media3-exoplayer:1.5.1
+androidx.media3:media3-extractor:1.5.1
+androidx.media3:media3-ui:1.5.1
+androidx.media:media:1.7.0
+androidx.recyclerview:recyclerview:1.3.0
+androidx.versionedparcelable:versionedparcelable:1.1.1
+com.google.guava:failureaccess:1.0.2
+com.google.guava:guava:33.3.1-android
+com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava
+org.jetbrains.kotlin:kotlin-stdlib-common:1.8.0
+org.jetbrains.kotlin:kotlin-stdlib:1.8.0
+org.jetbrains:annotations:13.0
+
+mandarin.dat is derived from Unicode 17.0 Unihan_Readings.txt, kMandarin (U+3400..U+9FFF, first reading without tones). Unicode License V3: Unicode-3.0.txt.
+https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip SHA256 f7a48b2b545acfaa77b2d607ae28747404ce02baefee16396c5d2d7a8ef34b5e

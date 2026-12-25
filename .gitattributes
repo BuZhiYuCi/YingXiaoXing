@@ -1,0 +1,12 @@
+# Keep the imported source and binary fixtures byte-identical across platforms.
+* -text
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+*.md text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+*.png binary
+*.jar binary
+*.dat binary
+*.mp4 binary
+*.ts binary

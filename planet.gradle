@@ -1,0 +1,14 @@
+allprojects { p ->
+    p.plugins.withId("com.android.application") {
+        p.android.testOptions.unitTests.includeAndroidResources = true
+        p.android.sourceSets.test.java.srcDir(new File(p.rootDir,"checkPlanet"))
+        p.dependencies.add("testImplementation","org.robolectric:robolectric:4.14.1")
+        p.tasks.withType(Test).configureEach {
+            new File(p.rootDir,"renderPlanet").mkdirs()
+            systemProperty "render.dir",new File(p.rootDir,"renderPlanet").canonicalPath
+            maxHeapSize="2g"
+        }
+    }
+}
+
+

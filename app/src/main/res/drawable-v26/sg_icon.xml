@@ -1,0 +1,5 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/star_space"/>
+    <foreground android:drawable="@drawable/xiaoxing_foreground"/>
+    <monochrome android:drawable="@drawable/xiaoxing_mono"/>
+</adaptive-icon>
